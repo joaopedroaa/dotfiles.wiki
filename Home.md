@@ -1,5 +1,3 @@
-### .files
-
 [Generating a new SSH](https://docs.github.com/en/github-ae@latest/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
 
 Install openssh
