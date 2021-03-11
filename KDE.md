@@ -4,7 +4,7 @@ Display manager
 pacman -S xorg
 ```
 
-wm
+Plasma
 
 ```sh
 pacman -S
