@@ -5,7 +5,7 @@
 
 
 Desktop environment 
-[KDE](https://github.com/joaopedroaats/dotfiles/wiki/KDE)
+- [KDE](https://github.com/joaopedroaats/dotfiles/wiki/KDE)
 
 
 Tiling Window Manager
