@@ -2,15 +2,8 @@
 
 ## Install
 - [Arch Linux UEFI](https://github.com/joaopedroaats/dotfiles/wiki/Arch-Linux-UEFI)
-
-
-Desktop environment 
-- [KDE](https://github.com/joaopedroaats/dotfiles/wiki/KDE)
-
-
-Tiling Window Manager
-- [I3](https://github.com/joaopedroaats/dotfiles/wiki/I3)
-
+- [DE - KDE](https://github.com/joaopedroaats/dotfiles/wiki/KDE)
+- [WM - I3](https://github.com/joaopedroaats/dotfiles/wiki/I3)
 
 ## Config
 
