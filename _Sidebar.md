@@ -4,6 +4,9 @@
 - [Arch Linux UEFI](https://github.com/joaopedroaats/dotfiles/wiki/Arch-Linux-UEFI)
 - [DE - KDE](https://github.com/joaopedroaats/dotfiles/wiki/KDE)
 - [WM - I3](https://github.com/joaopedroaats/dotfiles/wiki/I3)
+- [WM - xmonad](https://github.com/joaopedroaats/dotfiles/wiki/xmonad)
+
+
 
 ## Config
 
