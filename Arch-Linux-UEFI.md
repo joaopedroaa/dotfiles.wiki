@@ -1,5 +1,3 @@
-# Arch Linux Install (GPT / UEFI)
-
 [Installation Guide](https://wiki.archlinux.org/index.php/Installation_guide)
 
 ## Check the internet
