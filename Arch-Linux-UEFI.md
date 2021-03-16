@@ -128,7 +128,7 @@ arch-chroot /mnt
 passwd
 ```
 
-## Fix pacman key
+## Pacman key
 ```sh
 sudo pacman -S archlinux-keyring
 pacman-key --init
@@ -141,7 +141,8 @@ pacman-key --refresh-keys
 Bios
 
 ```sh
-grub-install --target=x86_64-efi --bootloader-id=Archlinux --efi-directory=/boot/efi  --recheck
+# --target=x86_64-efi
+grub-install --bootloader-id=Archlinux --efi-directory=/boot/efi --recheck
 
 # cp /usr/share/locale/en@quot/LC_MESSAGES/grub.mo /boot/grub/locale/en.mo
 ```
@@ -157,7 +158,7 @@ reboot
 ```
 
 
-# After Reboot
+# --- Reboot 1 
 
 
 ## Activate Internet
@@ -168,14 +169,14 @@ systemctl enable NetworkManager
 ## Configurar hostname
 
 ```sh
-echo joaopedro >> /etc/hostname
+echo Archlinux >> /etc/hostname
 ```
 
 ## Configurar usuario e sudo
 
 ```sh
 # Fast
-useradd -m -g users -G wheel joaopedro
+useradd -m -g users -G audio,video,network,wheel,storage,rfkill joaopedro
 echo "joaopedro ALL=(ALL) NOPASSWD: ALL" >> /etc/sudoers
 
 # Best
@@ -183,33 +184,19 @@ useradd -m -g users joaopedro
 groupadd sudo
 useradd -a -G sudo joaopedro
 echo "%sudo ALL=(ALL) NOPASSWD: ALL" >> /etc/sudoers
+
+# arcolinuxd
+useradd -m -g users -G audio,video,network,wheel,storage,rfkill -s /bin/bash joaopedro
+echo "%wheel ALL=(ALL) ALL" >> /etc/sudoers
 ```
-
-
-
-
-
 
 
 ```sh
-
+passwd joaopedro
+reboot
 ```
 
-
-
-
-```sh
-
-```
-
-
-
-
-
-
-
-
-
+# --- Reboot 2
 
 
 
@@ -224,8 +211,7 @@ or -->
 ```sh
 timedatectl set-timezone America/Sao_Paulo
 systemctl enable ntpdate
-
-
+```
 
 
 ## keyboard layout
@@ -236,16 +222,18 @@ ls /usr/share/kbd/keymaps/**/*.map.gz
 ls /usr/share/kbd/keymaps/**/*.map.gz | less
 ```
 
+
 ```sh
 loadkeys us-acentos
 ```
 
 
+
 ## Configurar localização
 
-Descomente `en_US.UTF-8` e `pt_BR.UTF-8`
-
+locale.ge
 ```sh
+Descomente `en_US.UTF-8` e `pt_BR.UTF-8`
 nano /etc/locale.gen
 ```
 
@@ -253,8 +241,19 @@ nano /etc/locale.gen
 locale-gen
 ```
 
+locale.conf
 ```sh
 echo LANG=pt_BR.UTF-8 >> /etc/locale.conf
 ```
 
 
+## Enable multilib
+```sh
+nano /etc/pacman.conf
+```
+
+
+```sh
+[multilib]
+include = /etc/pacman.d/mirrorlist
+```
