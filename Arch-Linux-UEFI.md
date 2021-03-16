@@ -223,11 +223,8 @@ or -->
 
 ```sh
 timedatectl set-timezone America/Sao_Paulo
-```
+systemctl enable ntpdate
 
-```sh
-systemctl enable ntpd
-```
 
 
 
