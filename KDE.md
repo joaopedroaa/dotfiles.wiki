@@ -1,8 +1,21 @@
+
+Display server  
+
+```sh
+pacman -S xorg 
+```
+
 Display manager 
 
 ```sh
-pacman -S xorg
+pacman -S 
+  lightdm
+  lightdm-gtk-greeter 
+  lightdm-gtk-greeter-settings 
+  # xorg-xinit
+
 ```
+
 
 Plasma
 
@@ -14,5 +27,6 @@ pacman -S
 
 
 ```sh
-systemctl enable sddm
+sudo systemctl enable lightdm
+# sudo systemctl enable sddm
 ```
