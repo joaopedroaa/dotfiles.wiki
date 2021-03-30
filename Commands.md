@@ -1,12 +1,12 @@
-# Remove node_modules
+## Remove node_modules
 
 
-### Size
+#### Size
 ```
 find . -name "node_modules" -type d -prune -print | xargs du -chs
 ```
 
-### Remove
+#### Remove
 ```
 find . -name 'node_modules' -type d -prune -print -exec rm -rf '{}' \;
 ```
