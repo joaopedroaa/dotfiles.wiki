@@ -38,7 +38,7 @@ pacman -S
   xterm
 ```
 
-#### WM - Plasma
+#### DE - Plasma
 ```sh
 pacman -S
   plasma-meta
@@ -46,7 +46,7 @@ pacman -S
 ```
 
 
-#### WM - Plasma + I3
+#### DE - Plasma + I3
 Write the following into `/usr/share/xsessions/plasma-i3.desktop`
 
 ```sh
