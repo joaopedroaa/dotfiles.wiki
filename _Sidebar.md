@@ -12,6 +12,8 @@
 
 - [Generating a new SSH](https://github.com/joaopedroaats/dotfiles/wiki/Generating-a-new-SSH)
 - [PostgreSQL](https://github.com/joaopedroaats/dotfiles/wiki/PostgreSQL)
+- [LAMP](https://github.com/joaopedroaats/dotfiles/wiki/LAMP)
+
 
 
 ## Misc
