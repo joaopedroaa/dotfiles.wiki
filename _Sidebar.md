@@ -13,3 +13,7 @@
 
 - [Generating a new SSH](https://github.com/joaopedroaats/dotfiles/wiki/Generating-a-new-SSH)
 - [Commands](https://github.com/joaopedroaats/dotfiles/wiki/Commands)
+
+## Misc
+
+- [PostgreSQL](https://github.com/joaopedroaats/dotfiles/wiki/PostgreSQL)
