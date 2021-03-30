@@ -3,18 +3,15 @@
 ## Check the internet
 
 ```sh
-ip link
-#
-wifi-menu
-#
 ping google.com
+#
+ip link
+wifi-menu
+
 ```
 
-## Partition the disks
+## [Partition the disks](https://wiki.archlinux.org/index.php/Partitioning)
 
-[Partitioning](https://wiki.archlinux.org/index.php/Partitioning)
-
-Liste todos os discos
 
 ```sh
 fdisk -l
