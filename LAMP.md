@@ -180,5 +180,5 @@ Enjoy :)
 
 ## Reference
 
-[tutofox](https://www.tutofox.com/linux/manjaro-install-apache-mariadb-mysql-php-lamp/)
-[Samuel Turner](https://samuel-turner.co.uk/installing-composer-in-manjaro/)
+- [tutofox](https://www.tutofox.com/linux/manjaro-install-apache-mariadb-mysql-php-lamp/)
+- [Samuel Turner](https://samuel-turner.co.uk/installing-composer-in-manjaro/)
