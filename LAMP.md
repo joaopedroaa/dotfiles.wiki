@@ -1,5 +1,3 @@
-# Install LAMP on Arch
-
 ## Update
 
 Check if your system has updates available before run the commands.
