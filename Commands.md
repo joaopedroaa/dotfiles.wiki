@@ -22,7 +22,7 @@ history | awk '{print $2}' | sort | uniq -c | sort -rn | head -10
 
 - Fix ntfs hd
 ```sh
-alias clearhd="sudo ntfsfix -b /dev/sdb1"
+ntfsfix -b /dev/sdb1
 ```
 
 
