@@ -11,7 +11,7 @@ find . -name "node_modules" -type d -prune -print | xargs du -chs
 find . -name 'node_modules' -type d -prune -print -exec rm -rf '{}' \;
 ```
 
----
+## One line
 
 
 - List of commands you use most often
@@ -29,7 +29,7 @@ ntfsfix -b /dev/sdb1
 
 
 
----
+
 
 
 [pkexec chmod 555 /etc/sudoers](https://askubuntu.com/questions/304212/how-to-solve-sudo-etc-sudoers-d-is-world-writable)
