@@ -9,6 +9,11 @@ history | awk '{print $2}' | sort | uniq -c | sort -rn | head -10
 ntfsfix -b /dev/sdb1
 ```
 
+- Xinerama stuf
+```
+grep -i xine /var/log/Xorg.0.log
+```
+
 
 - Size node_modules
 ```sh
