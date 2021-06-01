@@ -31,4 +31,10 @@ find . -name 'node_modules' -type d -prune -print -exec rm -rf '{}' \;
 sudo chown userName -R folderFileName
 ```
 
+- "Failed to init transaction (unable to lock database)" error
+```sh
+sudo rm /var/lib/pacman/db.lck
+```
+
+
 [pkexec chmod 555 /etc/sudoers](https://askubuntu.com/questions/304212/how-to-solve-sudo-etc-sudoers-d-is-world-writable)
