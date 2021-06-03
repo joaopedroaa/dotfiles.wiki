@@ -8,3 +8,4 @@
 - [PostgreSQL](https://github.com/joaopedroaats/dotfiles/wiki/PostgreSQL)
 - [LAMP](https://github.com/joaopedroaats/dotfiles/wiki/LAMP)
 - [Commands](https://github.com/joaopedroaats/dotfiles/wiki/Commands)
+- [Firefox](https://github.com/joaopedroaats/dotfiles/wiki/Firefox)
