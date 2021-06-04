@@ -4,8 +4,7 @@
 | - | - |
 | ui.context_menus.after_mouseup | true  |
 | media.peerconnection.enabled   | false |
-| privacy.resistfingerprinting   | true  |
-| browser.formfill.enable        | false |
 | geo.enabled                    | false |
-| browser.newtabpage.activity-stream.feeds.telemetry | false |
+| browser.formfill.enable        | false |
 | browser.pingcentre.telemetry   | false |
+| browser.newtabpage.activity-stream.feeds.telemetry | false |
