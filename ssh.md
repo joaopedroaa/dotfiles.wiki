@@ -12,6 +12,8 @@ https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generati
 
 `cat /home/joaopedro/.ssh/id_ed25519.pub`
 
+https://github.com/settings/keys
+
 `eval "$(ssh-agent -s)"`
 
 `ssh-add ~/.ssh/id_ed25519`
