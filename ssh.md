@@ -1,3 +1,5 @@
+https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
+
 `ssh-keygen -t ed25519 -C "your_email@example.com"`
 
 ``ssh-keygen -t ed25519 -C "joaopedroaats@pm.me"``
@@ -8,6 +10,8 @@
 
 > Enter same passphrase again: [Type passphrase again]
 
-eval "$(ssh-agent -s)"
+`cat /home/joaopedro/.ssh/id_ed25519.pub`
 
-ssh-add ~/.ssh/id_ed25519
+`eval "$(ssh-agent -s)"`
+
+`ssh-add ~/.ssh/id_ed25519`
