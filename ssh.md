@@ -1,5 +1,6 @@
-ssh-keygen -t ed25519 -C "your_email@example.com"
-ssh-keygen -t ed25519 -C "joaopedroaats@pm.me"
+`ssh-keygen -t ed25519 -C "your_email@example.com"`
+
+``ssh-keygen -t ed25519 -C "joaopedroaats@pm.me"``
 
 > Enter a file in which to save the key (/home/YOU/.ssh/id_ALGORITHM):[Press enter]
 
